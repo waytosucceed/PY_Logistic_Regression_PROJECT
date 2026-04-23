@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width: device-width, initial-scale=1.0">
+    <title>PROJECT</title>
+    <link rel="icon" type="image/x-icon" href="Logo_last.png" />
+    <link href="https://fonts.googleapis.com/css2?family=Comic+Neue:wght@400;700&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #ffde57;
+            text-align: center;
+            color: #333;
+            word-wrap: break-word;
+        }
+
+        .header {
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+            padding: 5px 30px;
+            background-color: white;
+            text-align: left;
+        }
+
+        .logo {
+            width: 5%;
+        }
+
+        img {
+            vertical-align: middle;
+        }
+
+        .header-image {
+            width: 30%;
+            height: auto;
+            margin-bottom: 10px;
+        }
+
+        .container {
+            margin: 1rem 2rem;
+            padding: 1rem;
+            background: #fff;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        h1 {
+            color: #007bff;
+            font-size: 2em;
+            margin-bottom: 20px;
+        }
+
+        p {
+            font-size: 1.2em;
+            line-height: 1.5;
+            margin: 20px 2rem;
+            margin-bottom: 0 !important;
+        }
+
+        .highlight {
+            background: #eee;
+            padding: 10px;
+            border-radius: 4px;
+            font-weight: bold;
+        }
+
+        .image-container {
+            margin: 20px 0;
+        }
+
+        .image-container img {
+            width: 100%;
+            max-width: 250px;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        .footer {
+            background: #007bff;
+            color: #fff;
+            padding: 10px;
+            margin-top: 20px;
+            border-radius: 8px;
+        }
+
+        .button {
+            display: inline-block;
+            padding: 10px 20px;
+            background-color: #007bff;
+            color: #fff;
+            text-decoration: none;
+            border-radius: 5px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+            transition: background-color 0.3s ease;
+            font-weight: bold;
+        }
+
+        .button:hover {
+            background-color: #0056b3;
+        }
+
+        ol {
+            li {
+                margin-bottom: 0.7rem;
+            }
+        }
+
+        .instruction-container {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .instruction-img {
+            width: 100%;
+            height: auto;
+        }
+
+        /* Modal styles */
+        .modal {
+            display: none;
+            position: fixed;
+            z-index: 1;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.4);
+            justify-content: center;
+            align-items: center;
+            overflow: auto;
+        }
+
+        .modal-content {
+            background-color: #fff;
+            padding: 20px;
+            border-radius: 10px;
+            width: 80%;
+            max-width: 800px;
+            max-height: 90vh;
+            overflow-y: auto;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+        }
+
+        .close {
+            color: #aaa;
+            float: right;
+            font-size: 28px;
+            font-weight: bold;
+        }
+
+        .close:hover,
+        .close:focus {
+            color: #000;
+            text-decoration: none;
+            cursor: pointer;
+        }
+
+        /* Style for hidden image */
+        .hidden-image {
+            display: none;
+            margin-top: 20px;
+            max-width: 100%;
+        }
+    </style>
+</head>
+
+<body>
+    <header class="header">
+        <img src="./logo/Logo.png" alt="Logo" class="logo" />
+        <img src="./logo/header.png" alt="Header" class="header-image" />
+    </header>
+    <div style="display: flex;font-size: 1.8rem;text-align: center;">
+     
+        <div style="width: 50%;text-align: center;">
+            <p style="text-align: center; font-size: 1.7rem; font-weight: bold; margin-bottom: 0;">
+         <a href="https://github.com/WayToSucceed-Coding/email_spam_data.git" target="_blank" class="button">👉🏽 Data set</a>
+    </p>
+        </div>
+        <div style="width: 50%;text-align: center;">
+            <p style="text-align: center; font-size: 1.7rem; font-weight: bold; margin-bottom: 0;">
+         <a href="https://colab.research.google.com/drive/1P8113DIyFK1n4r6IDnOKTRYEK9KvX5wY?usp=sharing" target="_blank" class="button">👉🏽 Project Template</a>
+    </p>
+        </div>
+    </div>
+    <div class="container">
+
+        <h1>Predicting Email Spam Using Logistic Regression</h1>
+        <p style="font-size: 1.5rem;text-align: left;">
+        In this project, you will build a <b>Logistic Regression classification model</b> to predict whether an email is <b>Spam (1)</b> or <b>Not Spam (0)</b> based on different characteristics of the email.
+<br>You will explore the data, train a machine learning model, evaluate its performance using <b>accuracy</b> and a <b>confusion matrix</b>, and use the model to classify new emails.
+        </p>
+      
+
+
+
+        <p style="font-size: 1.5rem;text-align: left;">
+            <b style="color: blueviolet;">Task 1: Open Project Template</b>
+<br>Open the Project Template link.
+<br><br><b style="color: blueviolet;">Task 2: Upload and Load the Dataset</b>
+<br><b>Step 1:</b> Import files from google.colab, then use the upload() function to upload the dataset email_spam_data.csv.
+<br><b>Step 2:</b> Import the pandas library and give it the nickname pd.
+<br><b>Step 3:</b> Import LogisticRegression from sklearn.linear_model.
+<br><b>Step 4:</b> Import train_test_split from sklearn.model_selection.
+<br><b>Step 5:</b> Import accuracy_score and confusion_matrix from sklearn.metrics.
+<br><b>Step 6:</b> Load the CSV file email_spam_data.csv using read_csv() and store it in a DataFrame named df.
+<br><b>Step 7:</b> Display the first 5 rows using df.head().
+
+<br><br><b style="color: blueviolet;">Task 3: Explore the Data</b>
+<br><b>Step 1:</b> Check the shape of the dataset using df.shape.
+<br><b>Step 2:</b> Check for missing values using df.isnull().sum().
+<br><b>Step 3:</b> Use df['spam'].value_counts() to see how many emails are spam and not spam.
+
+<br><br><b style="color: blueviolet;">Task 4: Prepare the Data</b>
+<br><b>Step 1:</b> Separate the input features and output variable.
+<br>Store the following columns in X using double brackets:
+        </p>
+
+        <ul style="font-size: 1.5rem;text-align: left;">
+            <li>email_length</li>
+<li>num_links</li>
+<li>num_exclamation_marks</li>
+
+
+        </ul>
+        <p style="font-size: 1.5rem;text-align: left;">
+            Store spam in y using single brackets.
+
+           <br><br><b style="color: blueviolet;">Task 5: Split the Data</b>
+<br><b>Step 1:</b> Use train_test_split() to split the dataset.
+<br><b>Step 2:</b> Use test_size = 0.2 and random_state = 42.
+<br><b>Step 3:</b> Store the results in X_train, X_test, y_train, and y_test.
+
+<br><br><b style="color: blueviolet;">Task 6: Scale the Features</b>
+<br><b>Step 1:</b> Import StandardScaler from sklearn.preprocessing.
+<br><b>Step 2:</b> Create a scaler object using StandardScaler() and store it in a variable named scaler.
+<br><b>Step 3:</b> Use the fit_transform() method of the scaler on X_train to learn how the training data should be adjusted and apply that adjustment. Store the result in X_train.
+<br><b>Step 4:</b> Use the transform() method of the scaler on X_test to apply the same scaling to the test data. Store the result in X_test.
+
+<br><br><b style="color: blueviolet;">Task 7: Train the Logistic Regression Model</b>
+<br><b>Step 1:</b> Create a LogisticRegression model object.
+<br><b>Step 2:</b> Train the model using fit() with X_train and y_train.
+
+<br><br><b style="color: blueviolet;">Task 8: Make Predictions</b>
+<br><b>Step 1:</b> Use the predict() method on X_test and store the results in y_pred.
+
+<br><br><b style="color: blueviolet;">Task 9: Evaluate Model Performance</b>
+<br><b>Step 1:</b> Calculate the accuracy score using accuracy_score(y_test, y_pred).
+<br><b>Step 2:</b> Generate the confusion matrix using confusion_matrix(y_test, y_pred).
+<br><b>Step 3:</b> Print all evaluation results.
+
+        </p>
+
+        <br><br><b style="color: blueviolet;">Task 10: Predict Spam for a New Email</b>
+<br><b>Step 1:</b> Ask the user to enter:
+
+        </p>
+        <ul style="font-size: 1.5rem;text-align: left;">
+            <li>email length</li>
+<li>number of links</li>
+<li>number of exclamation marks</li>
+
+
+        </ul>
+
+        <p style="font-size: 1.5rem;text-align: left;">
+            <b>Step 2:</b> Convert the values to numbers using float().
+<br><b>Step 3:</b> Wrap the values inside double brackets.
+<br><b>Step 4:</b> Use the transform() method of the scaler to scale the input values.
+<br><b>Step 5:</b> Pass the values into model.predict().
+<br><b>Step 6:</b> Print the result:
+
+        </p>
+
+        <ul style="font-size: 1.5rem;text-align: left;font-weight: 600;">
+            <li>1 → Spam</li>
+<li>0 → Not Spam</li>
+
+        </ul>
+
+       
+<!--        
+ <div style="text-align: left;">
+            <button class="button" id="showImageBtn">Sample Output</button>
+        </div> -->
+
+        <!-- Hidden Images -->
+
+        <img style="width: 60%;" src="1.gif" alt="Sample GIF" id="sampleImage1" class="hidden-image">
+      
+       
+
+      
+
+   
+
+    </div>
+
+    <script>
+        // Get the image and button elements
+
+        var image1 = document.getElementById("sampleImage1");
+
+        var button = document.getElementById("showImageBtn");
+
+        // When the user clicks the button, toggle the visibility of both images
+        button.onclick = function () {
+            if (image1.style.display === "none" || image1.style.display === "") {
+
+                image1.style.display = "block"; // Show the second image
+            } else {
+
+                image1.style.display = "none"; // Hide the first image
+                // Hide the second image
+            }
+        }
+    </script>
+
+</body>
+
+</html>
